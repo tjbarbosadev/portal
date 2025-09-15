@@ -2,6 +2,19 @@
   img {
     height: 100%;
     object-fit: cover;
+  }
+
+  .card {
+    position: relative;
     border-radius: 0.4rem;
+    overflow: hidden;
+
+    &::before {
+      position: absolute;
+      content: "";
+      inset: 0;
+      top: 50%;
+      background: linear-gradient(180deg, transparent 0%, #020617 100%);
+    }
   }
 }
