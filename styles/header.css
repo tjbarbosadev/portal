@@ -1,0 +1,25 @@
+#primary {
+  font: var(--menu);
+  padding-block: 2rem;
+
+  div {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+  }
+
+  div:nth-child(2) {
+    margin-inline: auto;
+  }
+
+  div:nth-child(3) {
+    justify-content: flex-end;
+  }
+}
+
+#secondary {
+  display: flex;
+  justify-content: space-between;
+  border-block: 1px solid var(--stroke-color);
+  padding-block: 1.4rem;
+}
