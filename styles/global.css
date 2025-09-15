@@ -31,6 +31,7 @@ html {
   --span: 600 1.4rem/1.45 var(--font-family);
   --paragraph: 400 1.6rem/1.6 var(--font-family);
   --paragraph-sm: 400 1.4rem/1.6 var(--font-family);
+  --content-tag: 500 1rem/1.2 var(--font-family);
 }
 
 body {
