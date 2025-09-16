@@ -4,6 +4,30 @@ section {
     padding-block: 1.2rem 2.4rem;
     border-top: 1px solid var(--stroke-color);
     font: var(--span);
+
+    a {
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+
+      p {
+        font: var(--span);
+      }
+
+      span {
+        background-image: url(../assets/icons/arrow-right.svg);
+        width: 1.6rem;
+        height: 1.6rem;
+      }
+
+      &:hover {
+        color: var(--brand-color-light);
+
+        span {
+          background-image: url(../assets/icons/arrow-right-hover.svg);
+        }
+      }
+    }
   }
 }
 
@@ -18,6 +42,7 @@ section {
 }
 
 #featured {
+  grid-area: featured;
   img {
     height: 100%;
     object-fit: cover;
@@ -53,32 +78,7 @@ section {
 }
 
 #weekly {
-  header {
-    a {
-      display: flex;
-      align-items: center;
-      gap: 0.4rem;
-
-      p {
-        font: var(--span);
-      }
-
-      span {
-        background-image: url(../assets/icons/arrow-right.svg);
-        width: 1.6rem;
-        height: 1.6rem;
-      }
-
-      &:hover {
-        color: var(--brand-color-light);
-
-        span {
-          background-image: url(../assets/icons/arrow-right-hover.svg);
-        }
-      }
-    }
-  }
-
+  grid-area: weekly;
   .news {
     grid-template-columns: repeat(4, 1fr);
 
@@ -100,6 +100,37 @@ section {
       p {
         font: var(--heading3);
       }
+    }
+  }
+}
+
+#ai {
+  grid-area: ai;
+  article {
+    h3 {
+      margin-block: 0.8rem 0.4rem;
+    }
+
+    img {
+      width: 17.6rem;
+      aspect-ratio: 1/1;
+      object-fit: cover;
+    }
+  }
+}
+
+aside {
+  grid-area: aside;
+
+  #more {
+    h3 {
+      margin-top: 0.8rem;
+    }
+
+    img {
+      width: 7.6rem;
+      aspect-ratio: 1/1;
+      object-fit: cover;
     }
   }
 }

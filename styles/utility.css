@@ -14,6 +14,10 @@
   gap: 1.6rem;
 }
 
+.gap-32 {
+  gap: 3.2rem;
+}
+
 .text-2xl {
   font: var(--heading1);
 }
@@ -24,4 +28,8 @@
 
 .text-lg {
   font: var(--heading3);
+}
+
+.text-sm {
+  font: var(--paragraph-sm);
 }

@@ -62,5 +62,14 @@ img {
 
 main {
   margin-top: 4rem;
-  gap: 8rem;
+  row-gap: 8rem;
+  column-gap: 3.6rem;
+  padding-bottom: 8rem;
+
+  grid-template-columns: 1fr 33%;
+
+  grid-template-areas:
+    "featured featured"
+    "weekly weekly"
+    "ai aside";
 }
